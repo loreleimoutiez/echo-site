@@ -12,7 +12,7 @@
 <body>
   <header class="top wrap">
     <a class="brand" href="#" aria-label="Echo home"><img src="./echo.svg" width="38" height="38" alt="">echo</a>
-    <nav aria-label="Main"><a href="#workspace">Workspace</a><a href="#voice">Voice</a><a href="#setup">Setup</a><a href="#faq">FAQ</a><span class="languages" role="group" aria-label="Language"><a href="./" lang="en" aria-current="page">EN</a><a href="./fr/" lang="fr">FR</a></span></nav>
+    <nav aria-label="Main"><a href="#workspace">Workspace</a><a href="#voice">Voice</a><a href="#setup">Setup</a><a href="#faq">FAQ</a><a href="https://github.com/loreleimoutiez/echo">GitHub</a><span class="languages" role="group" aria-label="Language"><a href="./" lang="en" aria-current="page">EN</a><a href="./fr/" lang="fr">FR</a></span></nav>
   </header>
   <main>
     <section class="hero wrap" id="workspace">
@@ -71,7 +71,6 @@
     <section class="setup wrap" id="setup" aria-labelledby="setup-title">
       <div><h2 id="setup-title">Install and configure Echo<span>.</span></h2><p class="lead">Install the workspace first. Add a different chat model or voice whenever you’re ready.</p></div>
       <div class="steps">
-        <p class="lead">Echo is in private preview. The installation steps below require access to the repository.</p>
         <details id="prerequisites"><summary>Check the prerequisites</summary>
           <div class="step-body">
             <p>Install Git, Node.js 22.13 or newer, npm, tmux 3.4 or newer, <a href="https://github.com/awf-project/cli">AWF</a>, and <a href="https://developers.openai.com/codex/cli">Codex CLI</a>. Echo uses AWF to run its conversation workflow. Check that the tools are available in your terminal before installing Echo.</p>
@@ -125,9 +124,17 @@ ECHO_CHAT_API_KEY=your-api-key</code></pre></div></div></details>
     <section class="codex-guide wrap" aria-labelledby="codex-guide-title">
       <h2 id="codex-guide-title">Work with Codex in Echo</h2>
       <div class="codex-examples">
-        <article><h3>Share the context you choose</h3><p>In <strong>Workspace → Watch</strong>, select a Codex tab and ask it for a summary. Send the prepared request from Codex, then review the summary in Echo. Attach it to your next message if you want Echo to use it.</p></article>
-        <article><h3>Save a handover for tomorrow</h3><p>Use <strong>Workspace → End-of-day recap</strong> to gather short updates from ready Codex tabs. Echo saves the recap in the chat. Return to that chat and run <code>/last-recap</code> to pick up the next day.</p></article>
+        <article><h3>Share the context you choose</h3><p>In <strong>Workspace → Watch</strong>, select a Codex tab and ask it for a summary. Send the prepared request from Codex, then review the summary in Echo. Attach it to your next message if you want Echo to use it.</p><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#share-context-from-a-codex-tab">Watch guide</a></article>
+        <article><h3>Save a handover for tomorrow</h3><p>Use <strong>Workspace → End-of-day recap</strong> to gather short updates from ready Codex tabs. Echo saves the recap in the chat. Return to that chat and run <code>/last-recap</code> to pick up the next day.</p><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#save-an-end-of-day-recap">Recap guide</a></article>
       </div>
+      <details class="guide-more"><summary>More in the user guide</summary>
+      <ul class="guide-links">
+        <li><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#attach-a-pdf">Attach a PDF</a></li>
+        <li><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#personality-and-lorebooks">Import a persona or lorebook</a></li>
+        <li><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#use-the-workspace">Save favorite folders and workspaces</a></li>
+        <li><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#customize-the-theme">Customize themes and status information</a></li>
+      </ul>
+      </details>
     </section>
     <section class="faq wrap" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Frequently asked questions</h2>
@@ -142,6 +149,6 @@ ECHO_CHAT_API_KEY=your-api-key</code></pre></div></div></details>
       </div>
     </section>
   </main>
-  <footer class="wrap"><a class="brand" href="#"><img src="./echo.svg" width="30" height="30" alt="">echo</a></footer>
+  <footer class="wrap"><a class="brand" href="#"><img src="./echo.svg" width="30" height="30" alt="">echo</a><a href="https://github.com/loreleimoutiez/echo">GitHub</a></footer>
 </body>
 </html>

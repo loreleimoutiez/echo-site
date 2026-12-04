@@ -12,7 +12,7 @@
 <body>
   <header class="top wrap">
     <a class="brand" href="#" aria-label="Accueil Echo"><img src="../echo.svg" width="38" height="38" alt="">echo</a>
-    <nav aria-label="Navigation principale"><a href="#workspace">Espace de travail</a><a href="#voice">Voix</a><a href="#setup">Configuration</a><a href="#faq">FAQ</a><span class="languages" role="group" aria-label="Langue"><a href="../" lang="en">EN</a><a href="../fr/" lang="fr" aria-current="page">FR</a></span></nav>
+    <nav aria-label="Navigation principale"><a href="#workspace">Espace de travail</a><a href="#voice">Voix</a><a href="#setup">Configuration</a><a href="#faq">FAQ</a><a href="https://github.com/loreleimoutiez/echo">GitHub</a><span class="languages" role="group" aria-label="Langue"><a href="../" lang="en">EN</a><a href="../fr/" lang="fr" aria-current="page">FR</a></span></nav>
   </header>
   <main>
     <section class="hero wrap" id="workspace">
@@ -71,7 +71,6 @@
     <section class="setup wrap" id="setup" aria-labelledby="setup-title">
       <div><h2 id="setup-title">Installer et configurer Echo<span>.</span></h2><p class="lead">Installez d’abord l’espace de travail. Vous pourrez choisir un autre modèle ou ajouter la voix quand vous le souhaitez.</p></div>
       <div class="steps">
-        <p class="lead">Echo est en aperçu privé. Les étapes ci-dessous nécessitent un accès au dépôt.</p>
         <details id="prerequisites"><summary>Vérifier les prérequis</summary>
           <div class="step-body">
             <p>Installez Git, Node.js 22.13 ou plus récent, npm, tmux 3.4 ou plus récent, <a href="https://github.com/awf-project/cli">AWF</a> et <a href="https://developers.openai.com/codex/cli">Codex CLI</a>. Echo utilise AWF pour exécuter son workflow de conversation. Vérifiez que ces outils sont accessibles depuis votre terminal avant d’installer Echo.</p>
@@ -125,9 +124,17 @@ ECHO_CHAT_API_KEY=your-api-key</code></pre></div></div></details>
     <section class="codex-guide wrap" aria-labelledby="codex-guide-title">
       <h2 id="codex-guide-title">Travailler avec Codex dans Echo</h2>
       <div class="codex-examples">
-        <article><h3>Partager le contexte que vous choisissez</h3><p>Dans <strong>Workspace → Watch</strong>, sélectionnez un onglet Codex et demandez un résumé. Envoyez la requête préparée depuis Codex, puis relisez le résumé dans Echo. Joignez-le à votre prochain message si vous souhaitez qu’Echo s’en serve.</p></article>
-        <article><h3>Préparer la reprise du lendemain</h3><p>Lancez <strong>Workspace → End-of-day recap</strong> pour rassembler les mises à jour des onglets Codex disponibles. Echo enregistre le bilan dans le chat. Le lendemain, revenez dans cette conversation et lancez <code>/last-recap</code>.</p></article>
+        <article><h3>Partager le contexte que vous choisissez</h3><p>Dans <strong>Workspace → Watch</strong>, sélectionnez un onglet Codex et demandez un résumé. Envoyez la requête préparée depuis Codex, puis relisez le résumé dans Echo. Joignez-le à votre prochain message si vous souhaitez qu’Echo s’en serve.</p><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#share-context-from-a-codex-tab">Guide de Watch (EN)</a></article>
+        <article><h3>Préparer la reprise du lendemain</h3><p>Lancez <strong>Workspace → End-of-day recap</strong> pour rassembler les mises à jour des onglets Codex disponibles. Echo enregistre le bilan dans le chat. Le lendemain, revenez dans cette conversation et lancez <code>/last-recap</code>.</p><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#save-an-end-of-day-recap">Guide du bilan (EN)</a></article>
       </div>
+      <details class="guide-more"><summary>Autres sujets dans le guide (EN)</summary>
+      <ul class="guide-links">
+        <li><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#attach-a-pdf">Joindre un PDF</a></li>
+        <li><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#personality-and-lorebooks">Importer une personnalité ou un lorebook</a></li>
+        <li><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#use-the-workspace">Enregistrer des dossiers et espaces favoris</a></li>
+        <li><a href="https://github.com/loreleimoutiez/echo/blob/main/docs/guide.md#customize-the-theme">Personnaliser les thèmes et l’affichage</a></li>
+      </ul>
+      </details>
     </section>
     <section class="faq wrap" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Questions fréquentes</h2>
@@ -142,6 +149,6 @@ ECHO_CHAT_API_KEY=your-api-key</code></pre></div></div></details>
       </div>
     </section>
   </main>
-  <footer class="wrap"><a class="brand" href="#"><img src="../echo.svg" width="30" height="30" alt="">echo</a></footer>
+  <footer class="wrap"><a class="brand" href="#"><img src="../echo.svg" width="30" height="30" alt="">echo</a><a href="https://github.com/loreleimoutiez/echo">GitHub</a></footer>
 </body>
 </html>

@@ -14,18 +14,6 @@ for (const button of document.querySelectorAll('.copy')) {
   });
 }
 
-function openLinkedStep() {
-  const step = document.getElementById(location.hash.slice(1));
-  if (step instanceof HTMLDetailsElement) step.open = true;
-}
-
-openLinkedStep();
-window.addEventListener('hashchange', openLinkedStep);
-document.addEventListener('click', event => {
-  const link = event.target.closest('a[href^="#"]');
-  if (link && link.hash === location.hash) openLinkedStep();
-});
-
 function updateLanguageLinks() {
   for (const link of document.querySelectorAll('.languages a')) {
     const url = new URL(link.href);
@@ -36,3 +24,30 @@ function updateLanguageLinks() {
 
 updateLanguageLinks();
 window.addEventListener('hashchange', updateLanguageLinks);
+
+const themeToggle = document.querySelector('.theme-toggle');
+const themeColor = document.querySelector('meta[name="theme-color"]');
+
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  themeToggle.textContent = theme === 'light' ? themeToggle.dataset.dark : themeToggle.dataset.light;
+  themeColor.content = getComputedStyle(document.documentElement).getPropertyValue('--paper').trim();
+}
+
+let theme = 'dark';
+try {
+  if (localStorage.getItem('echo-site-theme') === 'light') theme = 'light';
+} catch {
+  // The switch still works for the current page when browser storage is blocked.
+}
+setTheme(theme);
+themeToggle.hidden = false;
+themeToggle.addEventListener('click', () => {
+  theme = theme === 'dark' ? 'light' : 'dark';
+  setTheme(theme);
+  try {
+    localStorage.setItem('echo-site-theme', theme);
+  } catch {
+    // Keep the current selection even if it cannot be saved.
+  }
+});

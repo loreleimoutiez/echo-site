@@ -7,8 +7,8 @@
   <meta name="description" content="A terminal workspace with an assistant that remembers your projects.">
   <title>Echo — A terminal workspace for Codex and your projects</title>
   <link rel="icon" href="./echo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.f8eb27252cdb.css">
-  <script defer src="./site.39ad5eae3026.js"></script>
+  <link rel="stylesheet" href="./style.7c9cd56c695d.css">
+  <script defer src="./site.448adb59ff68.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -22,37 +22,74 @@
     </nav>
   </header>
   <main id="main">
-    <section class="hero frame" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Terminal workspace for developers</p>
-        <h1 id="hero-title"><span class="hero-title-first">Your Codex tabs.</span><br><em>Pick up where you left off.</em></h1>
-        <p class="lead">Echo brings your shells and Codex sessions together with an assistant that remembers each project. Talk through a change in plain language, then review the task Echo prepares for Codex.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#setup">Install Echo</a>
-          <a class="button secondary" href="#workspace">See how it works <span aria-hidden="true">↓</span></a>
+    <section class="story" aria-labelledby="hero-title">
+      <div class="story-stage frame">
+        <div class="story-copy">
+          <div class="story-step" data-story-step="0">
+            <p class="eyebrow">Terminal workspace for developers</p>
+            <h1 id="hero-title"><span class="hero-title-first">Your Codex tabs.</span><br><em>Pick up where you left off.</em></h1>
+            <p class="lead">Echo brings your shells and Codex sessions together with an assistant that remembers each project.</p>
+            <div class="hero-actions"><a class="button primary" href="#setup">Install Echo</a><a class="button secondary story-scroll-link" href="#workspace">See how it works <span aria-hidden="true">↓</span></a></div>
+          </div>
+          <div class="story-step" data-story-step="1">
+            <p class="eyebrow">Echo TUI</p>
+            <h2>The sessions come together.</h2>
+            <p class="lead">Your shells and native Codex tabs sit alongside a project chat. Ask Echo what you decided yesterday, then review the brief it prepares for Codex.</p>
+          </div>
+          <div class="story-step" data-story-step="2">
+            <p class="eyebrow">Echo Remote</p>
+            <h2>Take the same workspace with you.</h2>
+            <p class="lead">The Codex request you saw at your desk is still waiting on your phone. Review it and confirm your choice while Echo stays open on your computer.</p>
+            <a class="text-link" href="#setup">Get started with Echo <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="story-art" aria-hidden="true">
+          <div class="story-scattered">
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+            <div class="story-window"></div>
+          </div>
+          <div class="story-device"></div>
+          <div class="story-tui">
+            <div class="story-tui-bar"><img src="./echo.svg" alt="" width="24" height="24"><i></i><i></i><i></i></div>
+            <div class="story-tui-panes">
+              <div><i></i><i></i><i></i></div>
+              <div><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="story-phone">
+            <img src="./echo.svg" alt="" width="24" height="24">
+            <div class="story-phone-screen">
+              <div class="story-phone-list">
+                <i></i><i></i><i></i><i></i>
+              </div>
+              <div class="story-phone-chat">
+                <div class="story-phone-thread"><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="story-phone-composer"></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-      <figure class="workspace-preview" aria-label="Illustration of the Echo terminal workspace">
-        <div class="preview-bar">
-          <img src="./echo.svg" alt="" width="24" height="24">
-          <strong>Echo</strong>
-          <span>~/fieldnotes</span>
-        </div>
-        <div class="preview-panes">
-          <div class="preview-pane">
-            <h2>Shell</h2>
-            <p class="preview-command">$ git status --short</p>
-            <p><span class="preview-modified">M</span> src/sync/queue.ts</p>
-            <p><span class="preview-modified">A</span> test/reconnect.test.ts</p>
-          </div>
-          <div class="preview-pane preview-chat">
-            <h2>Project chat</h2>
-            <p><strong>You</strong><br>What did we decide about retries?</p>
-            <p><strong>Echo</strong><br>Keep one pending write per note. The queue stays on disk until sync succeeds.</p>
-          </div>
-        </div>
-        <figcaption>An illustrated Echo workspace</figcaption>
-      </figure>
+      <span class="story-anchor" id="echo-tui" aria-hidden="true"></span>
     </section>
 
     <section class="use-band" id="workspace" aria-labelledby="workspace-title">
